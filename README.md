@@ -2,7 +2,7 @@
 
 ## 🎓 Estudiante de Física | Aspirante a Científico de Datos | Machine Learning | Football Analytics
 
-Bienvenido a **Aprendiendo-Python**.
+Bienvenido a **Edo-football-physics-lab**.
 
 Soy estudiante del último semestre de la Licenciatura en Física y actualmente estoy realizando una transición hacia el mundo de la **Ciencia de Datos**, **Machine Learning** y la **Analítica Deportiva**, con especial interés en el fútbol.
 
