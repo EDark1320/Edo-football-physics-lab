@@ -3,7 +3,7 @@ def calcular_imc(peso,altura):
     return peso/altura**2
 
 def interpretar_imc(imc):
-    # Interpretar el valor de IMC segun la OMS:
+    # Interpretar el valor de IMC segun la OMS:60
     if imc < 18.5:
         return "Bajo peso","\033[93m" #Amarillo
     elif 18.5 <= imc < 25:
