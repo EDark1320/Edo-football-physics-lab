@@ -41,21 +41,34 @@ Este repositorio forma parte de mi portafolio profesional y documenta mi proceso
 
 # 📂 Estructura del repositorio
 
-```
-Aprendiendo-Python/
-
-├── 01_Fundamentos/
-├── 02_Control_de_Flujo/
-├── 03_Funciones/
-├── 04_Colecciones/
-├── 05_POO/
-├── 06_Archivos/
-├── 07_NumPy/
-├── 08_Pandas/
-├── 09_Matplotlib/
-├── 10_Proyectos/
-└── README.md
-```
+- [Edo-football-physics-lab/](./)
+  - [00_roadmap_30_dias/](./00_roadmap_30_dias/)
+    - [dia01_imc.py](./00_roadmap_30_dias/dia01_imc.py)
+    - [dia02_control_de_flujo_funciones.py](./00_roadmap_30_dias/dia02_control_de_flujo_funciones.py)
+    - [dia02_porcentaje_tiros_a_puerta.py](./00_roadmap_30_dias/dia02_porcentaje_tiros_a_puerta.py)
+  - [01_fundamentos/](./01_fundamentos/)
+    - [entrada_de_datos.py](./01_fundamentos/entrada_de_datos.py)
+    - [len.py](./01_fundamentos/len.py)
+    - [operadores_de_comparacion.py](./01_fundamentos/operadores_de_comparacion.py)
+    - [variables1.py](./01_fundamentos/variables1.py)
+  - [02_control_de_flujo/](./02_control_de_flujo/)
+    - [and_or_not_basico.py](./02_control_de_flujo/and_or_not_basico.py)
+    - [ejercicio_basico_if_else.py](./02_control_de_flujo/ejercicio_basico_if_else.py)
+    - [elif_basico.py](./02_control_de_flujo/elif_basico.py)
+    - [estructura_if.py](./02_control_de_flujo/estructura_if.py)
+  - [04_colecciones/](./04_colecciones/)
+    - [items_ejemplo.py](./04_colecciones/items_ejemplo.py)
+    - [items_ejemplo2.py](./04_colecciones/items_ejemplo2.py)
+  - [05_proyectos/](./05_proyectos/)
+    - [dashboard_futbolistas/](./05_proyectos/dashboard_futbolistas/)
+      - [dashboard_futbolistas.py](./05_proyectos/dashboard_futbolistas/dashboard_futbolistas.py)
+    - [mini_proyectos/](./05_proyectos/mini_proyectos/)
+      - [calculadora_energia_cinetica.py](./05_proyectos/mini_proyectos/calculadora_energia_cinetica.py)
+      - [calculadora_energia_potencial.py](./05_proyectos/mini_proyectos/calculadora_energia_potencial.py)
+      - [fizzbuzz.py](./05_proyectos/mini_proyectos/fizzbuzz.py)
+      - [fizzbuzz_while.py](./05_proyectos/mini_proyectos/fizzbuzz_while.py)
+      - [sistema_elegibilidad_jugadores.py](./05_proyectos/mini_proyectos/sistema_elegibilidad_jugadores.py)
+  - [README.md](./README.md)
 
 ---
 
